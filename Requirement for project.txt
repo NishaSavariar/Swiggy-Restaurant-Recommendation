@@ -1,0 +1,7 @@
+Requirement for project:
+
+
+streamlit
+pandas
+numpy
+scikit-learn
